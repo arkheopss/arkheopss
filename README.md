@@ -5,8 +5,8 @@
 [pro](https://pronouns.cc/@5mosh)nouns <img src="https://64.media.tumblr.com/b554a810678e4fda30575c2a2072a738/c9f14083942a6c44-d7/s250x400/662d537d841f05c8107ed8382a51f7ace88adc30.gifv" width="120">
   [ata](https://untildawn.atabook.org/)book
 
-I FOLLOW REALLY AWESOME PEOPLE!!! GO FOLLOW THEM YO!!!!!!!</p>
-ask for me discord!!!!!!</p>
+═══════════════════════════</p>
+ask for my discord!!!!!!</p>
 ![](https://64.media.tumblr.com/1ce92c66fcab15a3008c5d7fbc326c89/f5e172e504345e2b-ef/s100x200/912798c6cc8ad5771b99ee2d5c5f2e30d413775c.pnj)
 </p>
 
