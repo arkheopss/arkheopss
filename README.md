@@ -6,7 +6,7 @@
   [ata](https://untildawn.atabook.org/)book
 
 ═══════════════════════════</p>
-ask for my discord!!!!!!</p>
+hihihi!! im taking a small break from being online for a little while due to health reasons!!! ok ok</p>
 ![](https://64.media.tumblr.com/1ce92c66fcab15a3008c5d7fbc326c89/f5e172e504345e2b-ef/s100x200/912798c6cc8ad5771b99ee2d5c5f2e30d413775c.pnj)
 </p>
 
