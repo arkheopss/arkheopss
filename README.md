@@ -10,6 +10,4 @@ yoo you should nominate me for awards 👀</p>
 ![](https://64.media.tumblr.com/1ce92c66fcab15a3008c5d7fbc326c89/f5e172e504345e2b-ef/s100x200/912798c6cc8ad5771b99ee2d5c5f2e30d413775c.pnj)
 </p>
 
-[SIGN TREE RIGHT NOW (this link is to my tree if you couldnt tell) !!!!!!!!!!!!!!!!!!!!!!!!!](https://colormytree.me/2026/01M99VQTGZ2EVT0CPR99FK90XK)
-
 <img src="https://64.media.tumblr.com/c37f50fd8a62a9ca4fcd0c4c2194bf54/b1e2ab0e26a05a61-0c/s250x400/365ad79f73285e51a92793541ac4ee169880f87b.gifv" width="750">
